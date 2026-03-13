@@ -1,0 +1,58 @@
+[
+    {
+        "merged": "com.mip.agenda.app-debug-55:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.mip.agenda.app-main-57:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.mip.agenda.app-debug-55:/drawable_dot_indicator.xml.flat",
+        "source": "com.mip.agenda.app-main-57:/drawable/dot_indicator.xml"
+    },
+    {
+        "merged": "com.mip.agenda.app-debug-55:/layout_fragment_agenda.xml.flat",
+        "source": "com.mip.agenda.app-main-57:/layout/fragment_agenda.xml"
+    },
+    {
+        "merged": "com.mip.agenda.app-debug-55:/drawable_today_bg.xml.flat",
+        "source": "com.mip.agenda.app-main-57:/drawable/today_bg.xml"
+    },
+    {
+        "merged": "com.mip.agenda.app-debug-55:/mipmap-anydpi_ic_launcher_round.xml.flat",
+        "source": "com.mip.agenda.app-main-57:/mipmap-anydpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.mip.agenda.app-debug-55:/mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "com.mip.agenda.app-main-57:/mipmap-anydpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.mip.agenda.app-debug-55:/menu_add_edit_task_menu.xml.flat",
+        "source": "com.mip.agenda.app-main-57:/menu/add_edit_task_menu.xml"
+    },
+    {
+        "merged": "com.mip.agenda.app-debug-55:/navigation_nav_graph.xml.flat",
+        "source": "com.mip.agenda.app-main-57:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.mip.agenda.app-debug-55:/layout_calendar_day_layout.xml.flat",
+        "source": "com.mip.agenda.app-main-57:/layout/calendar_day_layout.xml"
+    },
+    {
+        "merged": "com.mip.agenda.app-debug-55:/layout_fragment_calendar.xml.flat",
+        "source": "com.mip.agenda.app-main-57:/layout/fragment_calendar.xml"
+    },
+    {
+        "merged": "com.mip.agenda.app-debug-55:/layout_activity_main.xml.flat",
+        "source": "com.mip.agenda.app-main-57:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.mip.agenda.app-debug-55:/layout_item_task.xml.flat",
+        "source": "com.mip.agenda.app-main-57:/layout/item_task.xml"
+    },
+    {
+        "merged": "com.mip.agenda.app-debug-55:/drawable_selected_day_bg.xml.flat",
+        "source": "com.mip.agenda.app-main-57:/drawable/selected_day_bg.xml"
+    },
+    {
+        "merged": "com.mip.agenda.app-debug-55:/layout_fragment_add_edit_task.xml.flat",
+        "source": "com.mip.agenda.app-main-57:/layout/fragment_add_edit_task.xml"
+    }
+]

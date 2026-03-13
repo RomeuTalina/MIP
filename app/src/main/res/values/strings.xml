@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Agenda</string>
+
+    <!-- Navigation -->
+    <string name="nav_agenda">Agenda</string>
+    <string name="nav_calendar">Calendar</string>
+
+    <!-- Priorities -->
+    <string name="priority_urgent">Urgent</string>
+    <string name="priority_important">Important</string>
+    <string name="priority_unimportant">Unimportant</string>
+
+    <!-- Agenda -->
+    <string name="filter_all">All</string>
+    <string name="empty_agenda">No tasks yet.\nTap + to add your first task.</string>
+    <string name="task_deleted">Task deleted</string>
+
+    <!-- Calendar -->
+    <string name="empty_day">No tasks for this day</string>
+
+    <!-- Add/Edit Task -->
+    <string name="add_task">New Task</string>
+    <string name="edit_task">Edit Task</string>
+    <string name="title_hint">Task title</string>
+    <string name="description_hint">Description (optional)</string>
+    <string name="select_date">Select Date</string>
+    <string name="select_time">Select Time</string>
+    <string name="set_time">Set time (optional)</string>
+    <string name="title_required">Title is required</string>
+    <string name="save">Save</string>
+    <string name="priority_label">Priority</string>
+    <string name="date_label">Date</string>
+    <string name="time_label">Time</string>
+</resources>

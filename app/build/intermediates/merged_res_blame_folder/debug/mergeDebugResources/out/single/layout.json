@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.mip.agenda.app-mergeDebugResources-54:/layout/item_task.xml",
+        "source": "com.mip.agenda.app-main-57:/layout/item_task.xml"
+    },
+    {
+        "merged": "com.mip.agenda.app-mergeDebugResources-54:/layout/fragment_agenda.xml",
+        "source": "com.mip.agenda.app-main-57:/layout/fragment_agenda.xml"
+    },
+    {
+        "merged": "com.mip.agenda.app-mergeDebugResources-54:/layout/fragment_calendar.xml",
+        "source": "com.mip.agenda.app-main-57:/layout/fragment_calendar.xml"
+    },
+    {
+        "merged": "com.mip.agenda.app-mergeDebugResources-54:/layout/fragment_add_edit_task.xml",
+        "source": "com.mip.agenda.app-main-57:/layout/fragment_add_edit_task.xml"
+    },
+    {
+        "merged": "com.mip.agenda.app-mergeDebugResources-54:/layout/activity_main.xml",
+        "source": "com.mip.agenda.app-main-57:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.mip.agenda.app-mergeDebugResources-54:/layout/calendar_day_layout.xml",
+        "source": "com.mip.agenda.app-main-57:/layout/calendar_day_layout.xml"
+    }
+]

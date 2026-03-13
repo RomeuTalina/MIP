@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.mip.agenda.app-mergeDebugResources-53:/values-ldltr-v21/values-ldltr-v21.xml",
+            "map": [
+                {
+                    "source": "/home/romeutalina/.gradle/caches/8.9/transforms/8298b03d460eeb521fbce69852e8f451/transformed/appcompat-1.7.0/res/values-ldltr-v21/values-ldltr-v21.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "112",
+                        "endOffsets": "163"
+                    }
+                }
+            ]
+        }
+    ]
+}

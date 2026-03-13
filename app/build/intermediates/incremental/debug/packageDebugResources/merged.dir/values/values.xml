@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="md_theme_dark_background">#191C1B</color>
+    <color name="md_theme_dark_error">#FFB4AB</color>
+    <color name="md_theme_dark_errorContainer">#93000A</color>
+    <color name="md_theme_dark_onBackground">#E1E3E0</color>
+    <color name="md_theme_dark_onError">#690005</color>
+    <color name="md_theme_dark_onErrorContainer">#FFDAD6</color>
+    <color name="md_theme_dark_onPrimary">#003731</color>
+    <color name="md_theme_dark_onPrimaryContainer">#74F8E2</color>
+    <color name="md_theme_dark_onSecondary">#1C3531</color>
+    <color name="md_theme_dark_onSecondaryContainer">#CCE8E1</color>
+    <color name="md_theme_dark_onSurface">#E1E3E0</color>
+    <color name="md_theme_dark_onSurfaceVariant">#BEC9C5</color>
+    <color name="md_theme_dark_onTertiary">#153349</color>
+    <color name="md_theme_dark_onTertiaryContainer">#CCE5FF</color>
+    <color name="md_theme_dark_outline">#899390</color>
+    <color name="md_theme_dark_primary">#53DBC6</color>
+    <color name="md_theme_dark_primaryContainer">#005047</color>
+    <color name="md_theme_dark_secondary">#B1CCC5</color>
+    <color name="md_theme_dark_secondaryContainer">#334B47</color>
+    <color name="md_theme_dark_surface">#191C1B</color>
+    <color name="md_theme_dark_surfaceContainer">#1D211F</color>
+    <color name="md_theme_dark_surfaceContainerHighest">#313634</color>
+    <color name="md_theme_dark_surfaceVariant">#3F4946</color>
+    <color name="md_theme_dark_tertiary">#ADC9E4</color>
+    <color name="md_theme_dark_tertiaryContainer">#2D4961</color>
+    <color name="md_theme_light_background">#FAFDFA</color>
+    <color name="md_theme_light_error">#BA1A1A</color>
+    <color name="md_theme_light_errorContainer">#FFDAD6</color>
+    <color name="md_theme_light_onBackground">#191C1B</color>
+    <color name="md_theme_light_onError">#FFFFFF</color>
+    <color name="md_theme_light_onErrorContainer">#410002</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_onPrimaryContainer">#00201C</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_onSecondaryContainer">#06201C</color>
+    <color name="md_theme_light_onSurface">#191C1B</color>
+    <color name="md_theme_light_onSurfaceVariant">#3F4946</color>
+    <color name="md_theme_light_onTertiary">#FFFFFF</color>
+    <color name="md_theme_light_onTertiaryContainer">#001E31</color>
+    <color name="md_theme_light_outline">#6F7976</color>
+    <color name="md_theme_light_primary">#006B5F</color>
+    <color name="md_theme_light_primaryContainer">#74F8E2</color>
+    <color name="md_theme_light_secondary">#4A635E</color>
+    <color name="md_theme_light_secondaryContainer">#CCE8E1</color>
+    <color name="md_theme_light_surface">#FAFDFA</color>
+    <color name="md_theme_light_surfaceContainer">#E7E9E6</color>
+    <color name="md_theme_light_surfaceContainerHighest">#E1E3E0</color>
+    <color name="md_theme_light_surfaceVariant">#DAE5E1</color>
+    <color name="md_theme_light_tertiary">#456179</color>
+    <color name="md_theme_light_tertiaryContainer">#CCE5FF</color>
+    <color name="on_surface">#191C1B</color>
+    <color name="on_surface_dark">#E1E3E0</color>
+    <color name="on_surface_variant">#3F4946</color>
+    <color name="priority_important">#F57C00</color>
+    <color name="priority_unimportant">#9E9E9E</color>
+    <color name="priority_urgent">#D32F2F</color>
+    <color name="seed">#00897B</color>
+    <color name="white">#FFFFFF</color>
+    <string name="add_task">New Task</string>
+    <string name="app_name">Agenda</string>
+    <string name="date_label">Date</string>
+    <string name="description_hint">Description (optional)</string>
+    <string name="edit_task">Edit Task</string>
+    <string name="empty_agenda">No tasks yet.\nTap + to add your first task.</string>
+    <string name="empty_day">No tasks for this day</string>
+    <string name="filter_all">All</string>
+    <string name="nav_agenda">Agenda</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="priority_important">Important</string>
+    <string name="priority_label">Priority</string>
+    <string name="priority_unimportant">Unimportant</string>
+    <string name="priority_urgent">Urgent</string>
+    <string name="save">Save</string>
+    <string name="select_date">Select Date</string>
+    <string name="select_time">Select Time</string>
+    <string name="set_time">Set time (optional)</string>
+    <string name="task_deleted">Task deleted</string>
+    <string name="time_label">Time</string>
+    <string name="title_hint">Task title</string>
+    <string name="title_required">Title is required</string>
+    <style name="Theme.Agenda" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/md_theme_light_primary</item>
+        <item name="colorOnPrimary">@color/md_theme_light_onPrimary</item>
+        <item name="colorPrimaryContainer">@color/md_theme_light_primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/md_theme_light_onPrimaryContainer</item>
+
+        
+        <item name="colorSecondary">@color/md_theme_light_secondary</item>
+        <item name="colorOnSecondary">@color/md_theme_light_onSecondary</item>
+        <item name="colorSecondaryContainer">@color/md_theme_light_secondaryContainer</item>
+        <item name="colorOnSecondaryContainer">@color/md_theme_light_onSecondaryContainer</item>
+
+        
+        <item name="colorTertiary">@color/md_theme_light_tertiary</item>
+        <item name="colorOnTertiary">@color/md_theme_light_onTertiary</item>
+        <item name="colorTertiaryContainer">@color/md_theme_light_tertiaryContainer</item>
+        <item name="colorOnTertiaryContainer">@color/md_theme_light_onTertiaryContainer</item>
+
+        
+        <item name="colorError">@color/md_theme_light_error</item>
+        <item name="colorOnError">@color/md_theme_light_onError</item>
+        <item name="colorErrorContainer">@color/md_theme_light_errorContainer</item>
+        <item name="colorOnErrorContainer">@color/md_theme_light_onErrorContainer</item>
+
+        
+        <item name="android:colorBackground">@color/md_theme_light_background</item>
+        <item name="colorOnBackground">@color/md_theme_light_onBackground</item>
+        <item name="colorSurface">@color/md_theme_light_surface</item>
+        <item name="colorOnSurface">@color/md_theme_light_onSurface</item>
+        <item name="colorSurfaceVariant">@color/md_theme_light_surfaceVariant</item>
+        <item name="colorOnSurfaceVariant">@color/md_theme_light_onSurfaceVariant</item>
+        <item name="colorOutline">@color/md_theme_light_outline</item>
+        <item name="colorSurfaceContainerHighest">@color/md_theme_light_surfaceContainerHighest</item>
+        <item name="colorSurfaceContainer">@color/md_theme_light_surfaceContainer</item>
+    </style>
+</resources>
