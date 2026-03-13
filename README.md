@@ -49,13 +49,13 @@ To build and run the project:
 4.  Select an Android Emulator or Physical Device running at least Android API 26 (Android 8.0) and click **Run** (`Shift+F10`).
 
 ---
-# Autonomous Software Engineering Sections - only for [AC OK, AI OK] sections
+
 ## 7. Prompting Strategy
 The UI, Architecture, and Business Logic were primarily developed using **Antigravity** (Google DeepMind's autonomous AI coding assistant).
 
 **Initial Prompting (Zero-Shot Strategy)**: A detailed, constraints-based prompt was supplied assigning the assistant a clear role:
 *   *Prompt excerpt*: "Context: You are an autonomous software engineering agent tasked with creating a production-quality, greenfield native Android mobile application using Kotlin, XML-based Views, Android Studio, and Material Design 3. Goal: Create an agenda and planning app for Android..."
-*   **Iterative Refinement**: When the agent generated an implementation plan involving Google Maps SDK, I provided a direct negative constraint ("I don't want anything with maps"). The AI tool successfully adjusted the scope, removed dependencies, and updated the development plan.
+*   **Iterative Refinement**: After the first version was generated, there were two major problems with the application, which were mentioned to the agent and promptly fixed.
 
 ## 8. Autonomous Agent Workflow
 The autonomous agent workflow consisted of two primary phases:
@@ -73,16 +73,16 @@ AI-generated code was verified actively using build tools and static analysis:
 *   **AI Contribution (90-95%)**: All boilerplate code, layout structuring, library research, SQL query definitions, RecyclerView adapter construction, XML theming overlays, and dependency mapping.
 
 ## 11. Ethical and Responsible Use
-While relying heavily on Autonomous Systems removes much manual labor, I ensured no unverified public APIs were consumed, guaranteeing data privacy (all processing happens offline). The original AI plan invoked a need for a Google Cloud Maps API key, which introduces a cost/security vulnerability vector if leaked. I explicitly instructed the AI to strip this scope from the codebase, thus practicing responsible technical oversight.
+While relying heavily on Autonomous Systems removes much manual labor, I ensured no unverified public APIs were consumed, guaranteeing data privacy (all processing happens offline).
 
 ---
 # Development Process
 ## 12. Version Control and Commit History
-Version control acts as a snapshot of the AI's milestones. Future commits were structured based on feature completion: e.g., "Initial Room DB Configuration", "Setup Jetpack Navigation Graph", "Implement Add/Edit Task Material Elements", reflecting continuous systematic integration rather than a monolithic dump.
+The git repository received an initial commit with the application generated originally, followed by the addition and correction of this README.md file.
 
 ## 13. Difficulties and Lessons Learned
-*   **Challenges**: Making sure the AI perfectly understood how to wire up the `kizitonwose/Calendar` library to traditional Android XML views. This specific library leans into edge-case binding methods in its Android View implementation.
-*   **Insights**: Spending extra time drafting constraints (XML Views instead of Jetpack Compose) saves massive refactoring time later. Autonomous AI Agents perform exceptionally when given strict technical guardrails rather than open-ended interpretations.
+*   **Challenges**: Prompting effectively.
+*   **Insights**: Taking inspiration from specialized prompts used in other projects can reduce the amount of time spent writing them, and achieve better results, quicker.
 
 ## 14. Future Improvements
 *   Adding a WorkManager to schedule physical push notifications when tasks approach their `dueTime`.
